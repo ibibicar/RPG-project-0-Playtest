@@ -1,0 +1,37 @@
+name: "Problemi di prestazioni"
+description: "Segnala scatti o rallentamenti."
+title: "[Problemi di prestazioni] "
+labels: ["Performance","Da verificare"]
+body:
+  - type: markdown
+    attributes:
+      value: "Compila i campi pertinenti. Ometti dati personali e controlla gli allegati."
+  - type: input
+    id: versione
+    attributes:
+      label: "Versione del gioco"
+      placeholder: "Ad esempio v0.5.0"
+  - type: textarea
+    id: hardware
+    attributes:
+      label: "Configurazione hardware"
+      description: "Indica sistema operativo, CPU, GPU e RAM se disponibili."
+  - type: input
+    id: risoluzione
+    attributes:
+      label: "Risoluzione e modalità finestra"
+  - type: input
+    id: fps
+    attributes:
+      label: "FPS medi indicativi"
+      description: "In Addestramento puoi leggere gli FPS con F3."
+  - type: dropdown
+    id: scatti
+    attributes:
+      label: "Scatti o rallentamenti"
+      options: ["Scatti isolati","Scatti frequenti","Rallentamento prolungato","Entrambi","Altro"]
+  - type: textarea
+    id: circostanze
+    attributes:
+      label: "Quando si verificano?"
+      description: "Indica modalità, posizione, azioni, numero di nemici e durata."

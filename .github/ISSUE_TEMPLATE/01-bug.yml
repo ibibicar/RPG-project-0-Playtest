@@ -1,0 +1,47 @@
+name: "Segnalazione bug"
+description: "Segnala un problema riproducibile o intermittente."
+title: "[Segnalazione bug] "
+labels: ["Bug","Da verificare"]
+body:
+  - type: markdown
+    attributes:
+      value: "Compila i campi pertinenti. Ometti dati personali e controlla gli allegati."
+  - type: input
+    id: versione
+    attributes:
+      label: "Versione del gioco"
+      placeholder: "Ad esempio v0.5.0"
+  - type: textarea
+    id: problema
+    attributes:
+      label: "Descrizione del problema"
+  - type: textarea
+    id: passi
+    attributes:
+      label: "Passi per riprodurlo"
+      description: "Indica modalità, area e azioni in ordine."
+  - type: textarea
+    id: atteso
+    attributes:
+      label: "Comportamento atteso"
+  - type: textarea
+    id: effettivo
+    attributes:
+      label: "Comportamento effettivo"
+  - type: dropdown
+    id: frequenza
+    attributes:
+      label: "Frequenza"
+      options: ["Sempre","Spesso","A volte","Una sola volta"]
+  - type: input
+    id: sistema
+    attributes:
+      label: "Sistema operativo e versione"
+  - type: textarea
+    id: hardware
+    attributes:
+      label: "Processore, scheda video e RAM, se conosciuti"
+  - type: textarea
+    id: allegati
+    attributes:
+      label: "Screenshot o video facoltativi"

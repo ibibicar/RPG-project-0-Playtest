@@ -1,0 +1,29 @@
+name: "Proposta di miglioramento"
+description: "Proponi una modifica a partire da una situazione di gioco."
+title: "[Proposta di miglioramento] "
+labels: ["Suggestion","Da verificare"]
+body:
+  - type: markdown
+    attributes:
+      value: "Compila i campi pertinenti. Ometti dati personali e controlla gli allegati."
+  - type: input
+    id: versione
+    attributes:
+      label: "Versione del gioco"
+      placeholder: "Ad esempio v0.5.0"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Descrizione dell’idea"
+  - type: textarea
+    id: problema
+    attributes:
+      label: "Quale problema risolverebbe?"
+  - type: textarea
+    id: benefici
+    attributes:
+      label: "Benefici per il gameplay"
+  - type: textarea
+    id: esempi
+    attributes:
+      label: "Esempi o riferimenti facoltativi"

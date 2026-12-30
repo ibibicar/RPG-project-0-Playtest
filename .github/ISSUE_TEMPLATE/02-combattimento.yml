@@ -1,0 +1,78 @@
+name: "Feedback sul combattimento"
+description: "Valuta da 1 (insoddisfacente) a 5 (ottimo). Lascia vuote le voci non provate."
+title: "[Feedback sul combattimento] "
+labels: ["Gameplay","Combat","Da verificare"]
+body:
+  - type: markdown
+    attributes:
+      value: "Compila i campi pertinenti. Ometti dati personali e controlla gli allegati."
+  - type: input
+    id: versione
+    attributes:
+      label: "Versione del gioco"
+      placeholder: "Ad esempio v0.5.0"
+  - type: dropdown
+    id: voto-1
+    attributes:
+      label: "Movimento (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-2
+    attributes:
+      label: "Salto (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-3
+    attributes:
+      label: "Schivata (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-4
+    attributes:
+      label: "Attacchi leggeri (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-5
+    attributes:
+      label: "Attacchi pesanti (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-6
+    attributes:
+      label: "Combo (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-7
+    attributes:
+      label: "Arco (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-8
+    attributes:
+      label: "Scudo (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-9
+    attributes:
+      label: "Parata perfetta (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-10
+    attributes:
+      label: "Abbassamento (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-11
+    attributes:
+      label: "Comportamento dei nemici (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: dropdown
+    id: voto-12
+    attributes:
+      label: "Divertimento generale (1–5)"
+      options: ["1","2","3","4","5"]
+  - type: textarea
+    id: note
+    attributes:
+      label: "Osservazioni libere"
+      description: "Quale azione vorresti rendere più naturale? Indica arma e avversario."
